@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Livro - Re-conto</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="container">
+        <form id="book-form">
+            <h1>Cadastro de Livro no Acervo</h1>
+            <p>Adicione um novo livro ao sebo "Re-conto".</p>
+
+            <div class="form-control">
+                <label for="titulo">Título do Livro</label>
+                <input type="text" id="titulo" placeholder="Ex: O Pequeno Príncipe">
+                <span class="error-message"></span>
+            </div>
+
+            <div class="form-control">
+                <label for="autor">Autor(a)</label>
+                <input type="text" id="autor" placeholder="Ex: Antoine de Saint-Exupéry">
+                <span class="error-message"></span>
+            </div>
+
+            <div class="form-control">
+                <label for="isbn">ISBN (13 dígitos)</label>
+                <input type="text" id="isbn" placeholder="Apenas números" maxlength="13">
+                <span class="error-message"></span>
+            </div>
+            
+            <div class="form-control">
+                <label for="genero">Gênero Literário</label>
+                <input type="text" id="genero" placeholder="Ex: Ficção, Aventura">
+                <span class="error-message"></span>
+            </div>
+
+            <div class="form-control">
+                <label for="editora">Editora</label>
+                <select id="editora">
+                    <option value="">Selecione uma editora</option>
+                    <option value="companhia">Companhia das Letras</option>
+                    <option value="rocco">Rocco</option>
+                    <option value="intrinseca">Intrínseca</option>
+                    <option value="outra">Outra</option>
+                </select>
+                <span class="error-message"></span>
+            </div>
+
+            <div class="form-control">
+                <label for="ano">Ano de Publicação</label>
+                <input type="number" id="ano" placeholder="Ex: 1943">
+                <span class="error-message"></span>
+            </div>
+
+            <div class="form-control">
+                <label for="paginas">Número de Páginas</label>
+                <input type="number" id="paginas" placeholder="Ex: 96">
+                <span class="error-message"></span>
+            </div>
+            
+             <div class="form-control">
+                <label for="estado">Estado de Conservação</label>
+                <input type="text" id="estado" placeholder="Ex: Seminovo, com marcas de uso">
+                <span class="error-message"></span>
+            </div>
+
+            <div class="form-control">
+                <label for="preco">Preço de Venda (R$)</label>
+                <input type="number" id="preco" step="0.01" placeholder="Ex: 19,90">
+                <span class="error-message"></span>
+            </div>
+
+            <div class="form-control">
+                <label for="sinopse">Sinopse</label>
+                <textarea id="sinopse" rows="4" placeholder="Mínimo de 20 caracteres..."></textarea>
+                 <span class="error-message"></span>
+            </div>
+
+            <button type="submit">Cadastrar Livro</button>
+
+            <div id="success-message" class="hidden">
+                <p>✅ Livro cadastrado com sucesso!</p>
+            </div>
+        </form>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
